@@ -1,4 +1,10 @@
-# Tabs
+# Summary
+
+Use this report to analyse the all the different tables and Latency in your workspace and agents, show costs and areas for optimisation. 
+This report checks the overall workspace Usage.
+
+
+# Workbook Tabs, explained:
 - - -
 
 ## Workspace Info
